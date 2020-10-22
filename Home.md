@@ -19,7 +19,12 @@ Lecciones de como ser un hacker.
 # Recursos en Inglés  
 ## Games  
 
-[IBM Terminal](https://www.ibm.com/security/digital-assets/cybersecurity-ops/terminal/)
+[IBM Terminal](https://www.ibm.com/security/digital-assets/cybersecurity-ops/terminal/)  
+Juego de gestión de tiempos y clicks sobre un ciberataque a la terminal de un aeropuerto. Muy visual  
+
+[https://web.mit.edu/mprat/Public/web/Terminus/Web/main.html](Terminus - MIT)  
+Juego que enseña los comandos de navegación por directorios mediante el uso de la terminal de Linux, al estilo de las clásicas aventuras conversacionales.  
+
 ## Privacy  
 
 [Australia - Cybersmart Challenge](https://www.esafety.gov.au/educators/classroom-resources/cybersmart-challenge  )
