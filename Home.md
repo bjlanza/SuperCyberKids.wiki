@@ -5,6 +5,9 @@ Un listado de recursos orientados a educar a niños y adolescentes en cibersegur
 # Recursos en Castellano  
 
 ## Privacidad  
+### INCIBE - Internet Secure for Kids
+
+[IS4K](https://www.is4k.es/)
 
 ## Ciberseguridad  
 ### Hacker HighSchool  
@@ -14,7 +17,15 @@ Lecciones de como ser un hacker.
 [Hacker High School](https://www.esafety.gov.au/educators/classroom-resources/cybersmart-challenge)
 
 # Recursos en Inglés  
+## Games  
 
+[IBM Terminal](https://www.ibm.com/security/digital-assets/cybersecurity-ops/terminal/)
 ## Privacy  
 
 [Australia - Cybersmart Challenge](https://www.esafety.gov.au/educators/classroom-resources/cybersmart-challenge  )
+
+## Computer Science
+https://k12cs.org/
+
+### Glossary
+[https://niccs.us-cert.gov/about-niccs/cybersecurity-glossary](Cert - Glossary )
