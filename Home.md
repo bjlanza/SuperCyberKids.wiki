@@ -19,6 +19,8 @@ Lecciones de como ser un hacker.
 # Recursos en Inglés  
 ## Games  
 
+[https://www.cyber.nj.gov/learn/e-learning-for-kids](https://www.cyber.nj.gov/learn/e-learning-for-kids)
+
 [IBM Terminal](https://www.ibm.com/security/digital-assets/cybersecurity-ops/terminal/)  
 Juego de gestión de tiempos y clicks sobre un ciberataque a la terminal de un aeropuerto. Muy visual  
 
