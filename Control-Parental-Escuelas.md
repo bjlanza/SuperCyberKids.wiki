@@ -23,3 +23,11 @@ Cambiar password
 '''
 pihole -a -p
 '''
+
+
+### NxFilter
+[NxFilter](https://www.binariuscogitans.com/control-parental-y-privacidad-con-nxfilter/)  
+
+
+SafeSearch
+https://support.google.com/websearch/answer/186669  
