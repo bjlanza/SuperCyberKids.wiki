@@ -19,7 +19,7 @@ Lecciones de como ser un hacker.
 # Recursos en Inglés  
 ## Games  
 
-[https://www.cyber.nj.gov/learn/e-learning-for-kids](https://www.cyber.nj.gov/learn/e-learning-for-kids)
+[Resources List](https://www.cyber.nj.gov/learn/e-learning-for-kids)
 
 [IBM Terminal](https://www.ibm.com/security/digital-assets/cybersecurity-ops/terminal/)  
 Juego de gestión de tiempos y clicks sobre un ciberataque a la terminal de un aeropuerto. Muy visual  
@@ -28,6 +28,8 @@ Juego de gestión de tiempos y clicks sobre un ciberataque a la terminal de un a
 Juego que enseña los comandos de navegación por directorios mediante el uso de la terminal de Linux, al estilo de las clásicas aventuras conversacionales.  
 
 [Nova Labs](https://www.pbs.org/wgbh/nova/labs/lab/cyber/)  
+
+[Faux Paw the techno cat](https://ikeepsafe.org/faux-paw-the-techno-cat/)  
 
 Juego con multitud de minipruebas para avanzar en Codigo (Por bloques) - Seguridad de Contraseñas y Phising
 
